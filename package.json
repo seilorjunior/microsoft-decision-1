@@ -16,6 +16,6 @@
     "check": "node --check server.js && node --check decision.js && node --check queue.js && node --check public/contract.js && node --check public/dataset.js && node --check public/app.js && node --check public/login.js && node --check scripts/setup-auth.js && node --check scripts/smoke.js && node --check scripts/check-quota.js && node --check scripts/package.js && node --check scripts/check-package.js && node --check scripts/browser-server.js"
   },
   "dependencies": {
-    "@azure/identity": "^4.13.0"
+    "@azure/identity": "^4.14.1"
   }
 }
